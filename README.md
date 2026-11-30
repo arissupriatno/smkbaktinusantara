@@ -1,2 +1,2 @@
-# spansa
+# spanMa
 gudangdata
